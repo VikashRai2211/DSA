@@ -1,4 +1,4 @@
-import java. util. *;
+import java.util.*;
 
 public class ifElse {
 
@@ -7,11 +7,11 @@ public class ifElse {
         int age = sc.nextInt();
 
         if (age >= 18) {
-            System. out. println ("adult");
+            System.out.println ("adult");
 
         }
         else {
-            System. out. println("no Adult");
+            System.out.println("no Adult");
         }
 
     }
