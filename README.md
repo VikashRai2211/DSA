@@ -10,53 +10,26 @@ This repository contains my journey of learning and practicing **Data Structures
 - Learn Data Structures and Algorithms.
 - Improve coding efficiency and optimization.
 - Prepare for technical interviews and coding challenges.
+  
+🎯 What I'm Learning
 
-## 💻 Technologies Used
-- **Language:** Java
-- **IDE:** Visual Studio Code
-- **Platform:** GitHub
+Data Structures & Algorithms
 
-## 📚 Topics Covered
+Problem Solving & Logical Thinking
 
-- Java Basics
-- Arrays
-- Strings
-- Searching Algorithms
-- Sorting Algorithms
-- Recursion
-- Linked List
-- Stack
-- Queue
-- Hashing
-- Trees
-- Binary Search Trees
-- Graphs
-- Dynamic Programming
+Java Programming
 
-## 🧠 Skills I Am Developing
+Algorithm Optimization
 
-- Problem Solving
-- Logical Thinking
-- Analytical Skills
-- Algorithm Design
-- Code Optimization
-- Debugging
-- Java Programming
+Coding Skills
 
-## 📈 My Learning Journey
+🤖 Why Problem Solving Matters?
 
-I believe that consistency and practice are the keys to becoming a better programmer.
+In the age of AI, problem-solving skills are more important than ever. AI can generate solutions, but human thinking, logic, creativity, and the ability to solve problems make the real difference.
 
-I regularly practice coding problems, learn new concepts, and improve my ability to write clean and efficient code.
+My goal is not just to write code, but to develop the ability to think, analyze, and solve problems independently.
 
-## 🎯 Future Goals
-
-- Solve 300+ DSA problems.
-- Master Data Structures and Algorithms.
-- Improve time and space complexity analysis.
-- Become confident in technical interviews.
-
-## 👨‍💻 About Me
+##  About Me
 
 I am a BCA student passionate about programming, problem-solving, and software development.
 
